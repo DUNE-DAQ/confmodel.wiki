@@ -44,7 +44,7 @@ member.
 Given the configuration in the following snippets we can disable
 components at various levels of granularity.
 
-```
+```XML
 <obj class="DetectorToDaqConnection" id="crp4-connections">
  <rel name="contains">
   <ref class="DPDKReceiver" id="dpdk-np02srv003-receiver0"/>
