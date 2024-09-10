@@ -169,3 +169,10 @@ Segment root-segment
     Application: crp4-wiec contains: {crp4-connections<disabled indirectly>} <disabled due to state of related objects>
     Application: runp02srv003eth0 contains: {crp4-connections<disabled indirectly>} <disabled due to state of related objects>
 ```
+
+
+Disabling a single `HermesDataSender` within the `crp4-senders`
+resource set only disables the channels in that DataSender and has no
+knock on effects on other resources. Dsiabling all of the
+`HermesDataSender`s in the `ResourceSetAND` of course will have the
+same affect as disabling the set.
